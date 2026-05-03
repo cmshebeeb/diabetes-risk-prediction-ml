@@ -1,0 +1,7 @@
+data/raw
+data/processed
+models/*.pkl
+__pychache__/
+.ipynb_checkpoints/
+*.pyc
+reports/*.html
